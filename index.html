@@ -227,6 +227,18 @@ section.block{padding:104px 0}
 .figs b{display:block;font:700 40px/1 var(--display);letter-spacing:-.03em}
 .figs span{font-size:14.5px;color:var(--muted)}
 
+/* города и дилеры */
+.where{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.where p{margin-top:18px;max-width:36ch}
+.cities{list-style:none;margin:0;padding:0}
+.cities li{font:700 clamp(30px,4.4vw,60px)/1.1 var(--display);letter-spacing:-.035em;padding:16px 0;border-top:1px solid var(--line)}
+.cities li:last-child{border-bottom:1px solid var(--line)}
+.dealer{background:var(--blue);color:#fff;border-radius:var(--r);padding:56px;display:flex;justify-content:space-between;align-items:center;gap:40px}
+.dealer p{margin-top:16px;max-width:46ch;font-size:19px;color:rgba(255,255,255,.92)}
+.dealer :focus-visible{outline-color:#fff}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{background:#E8EEFB}
+
 /* вопросы */
 .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
 .qa details{border-top:1px solid var(--line)}
@@ -262,7 +274,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 @media (max-width:1000px){
   .nav{display:none}
   .top .btn{margin-left:auto}
-  .calc,.two,.about,.cta,.faq{grid-template-columns:1fr}
+  .calc,.two,.about,.cta,.faq,.where{grid-template-columns:1fr}
+  .where{gap:28px}
+  .dealer{flex-direction:column;align-items:flex-start;padding:40px 32px;gap:28px}
   .faq{gap:28px}
   .calc{padding:36px 32px 32px;gap:32px}
   .ask .sub{margin-top:0;padding-top:28px;max-width:52ch}
@@ -334,6 +348,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   .shot.a{min-height:400px}
   .shot.a>.bg{object-position:42% center}
   .two h2{margin-bottom:22px}
+  .dealer{margin-inline:-8px;padding:32px 22px;border-radius:24px}
+  .dealer p{font-size:17px}
+  .dealer .btn{width:100%}
+  .cities li{padding:13px 0}
   .qa summary h3{font-size:18px}
   .qa summary{padding:18px 0}
   .qa p{padding-right:0}
@@ -373,6 +391,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     "addressCountry": "KZ"
    },
    "areaServed": [
+    {
+     "@type": "City",
+     "name": "Алматы"
+    },
+    {
+     "@type": "City",
+     "name": "Астана"
+    },
+    {
+     "@type": "City",
+     "name": "Шымкент"
+    },
+    {
+     "@type": "City",
+     "name": "Кызылорда"
+    },
+    {
+     "@type": "City",
+     "name": "Актау"
+    },
     {
      "@type": "Country",
      "name": "Казахстан"
@@ -583,6 +621,30 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     },
     {
      "@type": "Question",
+     "name": "В каких городах можно купить котёл VSTON?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Котлы продаются в Алматы, Астане, Шымкенте, Кызылорде и Актау. В другие города Казахстана заказ можно оформить через Kaspi с доставкой."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли установка?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да, установка есть — доступность зависит от региона. Напишите или позвоните, уточним по вашему городу."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Есть ли гарантийное обслуживание?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. На котлы действует гарантия 3 года, есть сервисное гарантийное обслуживание."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Что входит в комплект котла VSTON?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -611,14 +673,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Одноконтурный котёл только отапливает дом. У двухконтурного есть второй контур, который греет воду для кранов и душа, поэтому отдельный бойлер не нужен."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Кто подключает газовый котёл?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Подключать газовое оборудование должна организация с допуском к таким работам. Мы помогаем с шеф-монтажом и первым запуском."
      }
     }
    ]
@@ -672,6 +726,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <li><b>3 года</b> гарантии</li>
       <li><b>Рассрочка Kaspi</b> на 24 месяца</li>
       <li><b>Дымоход и стабилизатор</b> в комплекте</li>
+      <li><b>Установка</b> и сервисное обслуживание</li>
+      <li><b>Доставка</b> по Казахстану через Kaspi</li>
     </ul>
   </div>
 </div>
@@ -826,10 +882,38 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     <ol class="steps">
       <li><h3>Выберите модель</h3><p>По ползунку на сайте или напишите нам площадь дома.</p></li>
       <li><h3>Оформите заказ</h3><p>На Kaspi — сразу или в рассрочку. Либо оставьте заявку здесь.</p></li>
-      <li><h3>Получите котёл</h3><p>Привезём с полным комплектом. Срок доставки указан в карточке.</p></li>
-      <li><h3>Подключите</h3><p>Газовый котёл подключает организация с допуском. Поможем с запуском.</p></li>
-      <li><h3>Пользуйтесь</h3><p>Гарантия три года, после неё — сервисная поддержка.</p></li>
+      <li><h3>Получите котёл</h3><p>Доставка через Kaspi по всему Казахстану. Срок указан в карточке товара.</p></li>
+      <li><h3>Установите</h3><p>Установка есть, доступность зависит от региона — уточним по вашему городу.</p></li>
+      <li><h3>Пользуйтесь</h3><p>Гарантия три года и сервисное гарантийное обслуживание.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="block" id="cities" style="padding-top:0">
+  <div class="wrap where">
+    <div>
+      <h2>Где купить</h2>
+      <p class="muted">Котлы есть в пяти городах. В остальные города Казахстана заказ приедет доставкой Kaspi.</p>
+    </div>
+    <ul class="cities">
+      <li>Алматы</li>
+      <li>Астана</li>
+      <li>Шымкент</li>
+      <li>Кызылорда</li>
+      <li>Актау</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="dealers" style="padding-top:0">
+  <div class="wrap">
+    <div class="dealer">
+      <div>
+        <h2>Ищем дилеров</h2>
+        <p>Продаёте отопительное оборудование или занимаетесь монтажом? Напишите нам — обсудим условия сотрудничества.</p>
+      </div>
+      <a class="btn btn-white" href="#request" data-msg="Хочу стать дилером котлов VSTON. Город: ">Стать дилером</a>
+    </div>
   </div>
 </section>
 
@@ -838,7 +922,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     <div class="pic"><video class="bg" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="https://videos.pexels.com/video-files/37208838/15762407_1280_720_50fps.mp4" type="video/mp4"></video><h2>ХИМТРАСТ поставляет инженерное оборудование больше 15 лет</h2></div>
     <div class="txt">
       <p>Комплектуем котельные, насосные и вентиляцию для жилых домов, бизнес-центров и производств в Казахстане, Кыргызстане и Узбекистане.</p>
-      <p class="muted">Если нужен не один настенный котёл, а котельная для ЖК, цеха или склада — <a href="#request">напишите</a>, подберём оборудование по проекту.</p>
+      <p class="muted">Котлы VSTON продаём с установкой и сервисным гарантийным обслуживанием. Если нужна котельная для ЖК, цеха или склада — <a href="#request">напишите</a>, подберём оборудование по проекту.</p>
       <div class="figs">
         <div><b>15+</b><span>лет на рынке</span></div>
         <div><b>200+</b><span>проектов</span></div>
@@ -853,11 +937,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     <h2>Частые вопросы о котлах</h2>
     <div class="qa">
         <details><summary><h3>Какой мощности котёл нужен для дома?</h3></summary><p>На каждые 10 м² с потолками до 3 метров нужен примерно 1 кВт. Для дома 100 м² подойдёт котёл на 16 кВт, для 200 м² — на 20–24 кВт, для 300 м² — на 32 кВт. Если потолки выше или дом слабо утеплён, берите с запасом около 20 %.</p></details>
+        <details><summary><h3>В каких городах можно купить котёл VSTON?</h3></summary><p>Котлы продаются в Алматы, Астане, Шымкенте, Кызылорде и Актау. В другие города Казахстана заказ можно оформить через Kaspi с доставкой.</p></details>
+        <details><summary><h3>Есть ли установка?</h3></summary><p>Да, установка есть — доступность зависит от региона. Напишите или позвоните, уточним по вашему городу.</p></details>
+        <details><summary><h3>Есть ли гарантийное обслуживание?</h3></summary><p>Да. На котлы действует гарантия 3 года, есть сервисное гарантийное обслуживание.</p></details>
         <details><summary><h3>Что входит в комплект котла VSTON?</h3></summary><p>Вместе с котлом идут стабилизатор напряжения, газовый шланг, газовый фильтр и коаксиальный дымоход. Докупать их отдельно не нужно.</p></details>
         <details><summary><h3>Можно ли купить котёл в рассрочку?</h3></summary><p>Да. Заказ оформляется через Kaspi.kz, доступна рассрочка на срок до 24 месяцев. Ежемесячный платёж указан рядом с каждой моделью.</p></details>
         <details><summary><h3>Работает ли котёл с тёплым полом?</h3></summary><p>Да. Котлы VSTON подключаются и к радиаторам, и к водяному тёплому полу.</p></details>
         <details><summary><h3>Чем двухконтурный котёл отличается от одноконтурного?</h3></summary><p>Одноконтурный котёл только отапливает дом. У двухконтурного есть второй контур, который греет воду для кранов и душа, поэтому отдельный бойлер не нужен.</p></details>
-        <details><summary><h3>Кто подключает газовый котёл?</h3></summary><p>Подключать газовое оборудование должна организация с допуском к таким работам. Мы помогаем с шеф-монтажом и первым запуском.</p></details>
     </div>
   </div>
 </section>
@@ -1044,7 +1130,8 @@ pick();
 
 // Ссылки на заявку подставляют результат подбора в сообщение
 document.addEventListener('click', e => {
-  if (e.target.closest('a[href="#request"]')){ const ta = $('reqTask'); if (!ta.value.trim()) ta.value = lastCalc; }
+  const a = e.target.closest('a[href="#request"]');
+  if (a){ const ta = $('reqTask'); if (a.dataset.msg) ta.value = a.dataset.msg; else if (!ta.value.trim()) ta.value = lastCalc; }
 });
 
 // ——— Бегущая строка: дублируем пункты, чтобы лента не кончалась ———
@@ -1056,7 +1143,7 @@ document.addEventListener('click', e => {
 
 // ——— Появление блоков при прокрутке ———
 document.documentElement.classList.add('js');
-document.querySelectorAll('.calc, .shot, .head, .list, .faq > *, .two > div, .steps li, .about > *, .cta').forEach(el => {
+document.querySelectorAll('.calc, .shot, .head, .list, .faq > *, .where > *, .dealer, .two > div, .steps li, .about > *, .cta').forEach(el => {
   el.classList.add('rv');
   const i = [...el.parentElement.children].filter(c => c.tagName === el.tagName).indexOf(el);
   if (el.matches('.shot, .steps li, .two > div, .about > *')) el.style.setProperty('--d', (i * 0.09) + 's');
