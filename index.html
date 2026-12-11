@@ -258,6 +258,25 @@ section.block{padding:104px 0}
 .part h2{font-size:clamp(36px,5.4vw,76px)}
 .part p{margin-top:18px;max-width:56ch;font-size:19px;color:#C9D0DC}
 
+/* этапы работы по объекту */
+.flow{background:var(--ink);color:#fff;border-radius:var(--r);padding:56px;margin-top:72px}
+.flow-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap;margin-bottom:40px}
+.flow-head .k{font-size:15.5px;font-weight:600;color:#8FB6FF}
+.flow-head h3{font:700 clamp(28px,3.4vw,46px)/1.05 var(--display);letter-spacing:-.03em;margin-top:10px;max-width:17ch}
+.flow-head>p{color:#C9D0DC;max-width:32ch}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:f}
+.flow li{counter-increment:f;position:relative;overflow:hidden;background:#141C2B;border-radius:20px;padding:26px 24px 24px;display:flex;flex-direction:column;transition:background .2s,transform .25s}
+.flow li:hover{background:#1B263A;transform:translateY(-4px)}
+.flow li::before{content:"0" counter(f);font:700 56px/1 var(--display);letter-spacing:-.04em;color:#6E9BFF;margin-bottom:22px}
+.flow li::after{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:#6E9BFF;transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.flow.in li::after{transform:scaleX(1)}
+.flow li:nth-child(2){--d:.12s}.flow li:nth-child(3){--d:.24s}.flow li:nth-child(4){--d:.36s}.flow li:nth-child(5){--d:.48s}.flow li:nth-child(6){--d:.6s}
+.flow h4{font:600 20px/1.25 var(--display);letter-spacing:-.015em;margin:0}
+.flow li p{color:#AEB6C4;margin-top:8px;font-size:15.5px}
+.flow .who{position:absolute;right:18px;top:22px;font-size:13px;font-weight:600;color:#0D1320;background:#8FB6FF;border-radius:999px;padding:6px 12px}
+.flow .got{margin-top:auto;padding-top:22px;display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600}
+.flow .got::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:#6E9BFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.3l2.6 2.6L13 6.6' fill='none' stroke='%230D1320' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px}
+
 /* города и дилеры */
 .where{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
 .where p{margin-top:18px;max-width:36ch}
@@ -316,6 +335,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   .top .btn{margin-left:auto}
   .calc,.two,.about,.cta,.faq,.where,.seg2{grid-template-columns:1fr}
   .types{grid-template-columns:1fr 1fr}
+  .flow{padding:40px 32px;margin-top:56px}
+  .flow ol{grid-template-columns:1fr 1fr}
   .quality{grid-template-columns:1fr 1fr}
   .cases{grid-template-columns:1fr}
   .steps.six{grid-template-columns:1fr 1fr}
@@ -398,6 +419,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   .dealer p{font-size:17px}
   .dealer .btn{width:100%}
   .cities li{padding:13px 0}
+  .flow{margin-inline:-8px;padding:28px 18px 18px;border-radius:24px;margin-top:44px}
+  .flow-head{margin-bottom:26px}
+  .flow ol{grid-template-columns:1fr;gap:10px}
+  .flow li{padding:20px 18px 18px}
+  .flow li::before{font-size:40px;margin-bottom:14px}
+  .flow .who{top:20px;right:16px}
+  .flow .got{padding-top:16px}
   .types,.quality{grid-template-columns:1fr;gap:0}
   .types li{border-top:1px solid var(--line);padding:18px 0}
   .quality li{padding:20px 0}
@@ -876,15 +904,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <li><h3>Заводы и цеха</h3><p>Технологический пар и тепло для производства, резервирование котлов.</p></li>
     </ul>
 
-    <h3 class="sub-h">Что делаем</h3>
-    <ol class="steps six">
-      <li><h3>Заявка</h3><p>Вы оставляете запрос или техническое задание.</p></li>
-      <li><h3>Расчёт и анализ проекта</h3><p>Инженеры считают тепловую нагрузку, изучают проект и подбирают решение.</p></li>
-      <li><h3>Спецификация и смета</h3><p>Сметчики готовят спецификацию оборудования и коммерческое предложение.</p></li>
-      <li><h3>Поставка</h3><p>Привозим оборудование одной поставкой и в согласованный срок.</p></li>
-      <li><h3>Монтаж и пусконаладка</h3><p>Шеф-монтаж, пуск и настройка котельной на объекте.</p></li>
-      <li><h3>Сопровождение</h3><p>Гарантийное и постгарантийное обслуживание.</p></li>
-    </ol>
+    <div class="flow">
+      <div class="flow-head">
+        <div>
+          <p class="k">Что делаем</p>
+          <h3>От заявки до работающей котельной</h3>
+        </div>
+        <p>Шесть этапов. После каждого у вас на руках понятный результат.</p>
+      </div>
+      <ol>
+        <li><h4>Заявка</h4><p>Вы оставляете запрос или техническое задание.</p><span class="got">Задача принята в работу</span></li>
+        <li><span class="who">Инженеры</span><h4>Расчёт и анализ проекта</h4><p>Инженеры считают тепловую нагрузку, изучают проект и подбирают решение.</p><span class="got">Расчёт нагрузки и схема котельной</span></li>
+        <li><span class="who">Сметчики</span><h4>Спецификация и смета</h4><p>Сметчики готовят спецификацию оборудования и коммерческое предложение.</p><span class="got">Смета и коммерческое предложение</span></li>
+        <li><h4>Поставка</h4><p>Привозим оборудование одной поставкой и в согласованный срок.</p><span class="got">Оборудование на объекте</span></li>
+        <li><h4>Монтаж и пусконаладка</h4><p>Шеф-монтаж, пуск и настройка котельной на объекте.</p><span class="got">Котельная запущена</span></li>
+        <li><h4>Сопровождение</h4><p>Гарантийное и постгарантийное обслуживание.</p><span class="got">Гарантия и сервис</span></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -1383,7 +1419,7 @@ document.addEventListener('click', e => {
 
 // ——— Появление блоков при прокрутке ———
 document.documentElement.classList.add('js');
-document.querySelectorAll('.calc, .shot, .head, .list, .faq > *, .where > *, .dealer, .types li, .quality li, .cases li, .sub-h, .part .wrap > *, .prose, .two > div, .steps li, .about > *, .cta').forEach(el => {
+document.querySelectorAll('.flow, .calc, .shot, .head, .list, .faq > *, .where > *, .dealer, .types li, .quality li, .cases li, .sub-h, .part .wrap > *, .prose, .two > div, .steps li, .about > *, .cta').forEach(el => {
   el.classList.add('rv');
   const i = [...el.parentElement.children].filter(c => c.tagName === el.tagName).indexOf(el);
   if (el.matches('.shot, .steps li, .two > div, .about > *, .types li, .quality li, .cases li')) el.style.setProperty('--d', (i * 0.09) + 's');
