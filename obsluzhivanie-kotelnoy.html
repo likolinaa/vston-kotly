@@ -321,6 +321,23 @@ ym(115025147, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLa
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/115025147" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<!-- Google Analytics (ХИМТРАСТ, G-FBBN7NDT5H) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FBBN7NDT5H"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-FBBN7NDT5H');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="wa.me"], a[href^="mailto:"]');
+  if (!a) return;
+  var h = a.getAttribute('href');
+  gtag('event', h.indexOf('tel:') === 0 ? 'phone_click' : h.indexOf('mailto:') === 0 ? 'email_click' : 'whatsapp_click', { link_url: h });
+});
+</script>
+<!-- Vercel Web Analytics -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body class="notranslate" translate="no">
 
