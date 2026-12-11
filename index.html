@@ -1104,6 +1104,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
  ]
 }
 </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115025147', 'ym');
+
+ym(115025147, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115025147" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body class="notranslate" translate="no">
 
@@ -1122,6 +1135,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     </a>
     <nav class="nav" aria-label="Разделы">
       <a href="#objects">Объектам</a>
+      <a href="#uslugi">Услуги</a>
       <a href="#home">Для дома</a>
       <a href="#cities">Доставка и монтаж</a>
       <a href="#dealers">Дилерам</a>
@@ -1222,6 +1236,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
         <li><h4>Сопровождение</h4><p>Гарантийное и постгарантийное обслуживание.</p><span class="got">Гарантия и сервис</span></li>
       </ol>
     </div>
+  </div>
+</section>
+
+<section class="block" id="uslugi" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2>Услуги для объектов</h2>
+      <p>Котельные и котлы для бизнеса и производства: что входит, этапы работы и ответы на частые вопросы — на отдельной странице по каждой услуге.</p>
+    </div>
+    <ul class="art-list">
+      <li><a href="/kotelnaya-pod-klyuch">Котельная под ключ</a></li>
+      <li><a href="/blochno-modulnye-kotelnye">Блочно-модульные котельные (БМК)</a></li>
+      <li><a href="/parovye-kotly">Паровые котлы для производства</a></li>
+      <li><a href="/vodogreynye-kotly">Водогрейные котлы для объектов</a></li>
+      <li><a href="/raschet-kotelnoy">Расчёт котельной и подбор оборудования</a></li>
+      <li><a href="/obsluzhivanie-kotelnoy">Обслуживание котельной</a></li>
+    </ul>
   </div>
 </section>
 
@@ -1717,7 +1748,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <footer>
   <div class="wrap">
     <span>© ХИМТРАСТ, Республика Казахстан · <a href="tel:+77011519757">+7 701 151 9757</a></span>
-    <span><a href="/stati">Статьи о котельных</a></span>
+    <span><a href="/kotelnaya-pod-klyuch">Котельная под ключ</a> · <a href="/stati">Статьи о котельных</a></span>
     <span>Обновлено <time datetime="2026-12-11">11 декабря 2026</time> · Разработчик — Elite Klimat</span>
   </div>
 </footer>
@@ -1943,6 +1974,7 @@ $('reqForm').addEventListener('submit', e => {
   rows.push(`Город: ${f.city.value.trim() || '—'}`);
   if (k === 'object') rows.push(`Тип объекта: ${f.otype.value}`, `Площадь или мощность: ${f.size.value.trim() || '—'}`);
   const body = rows.join('\n') + `\n\n${f.task.value.trim() || '—'}`;
+  if (window.ym) ym(115025147, 'reachGoal', 'lead_' + k);
   location.href = 'mailto:info@himtrust.com?subject=' + encodeURIComponent(KIND[k].subj) + '&body=' + encodeURIComponent(body);
   st.className = ''; st.textContent = 'Письмо открылось в вашей почтовой программе. Осталось нажать «Отправить».';
 });
