@@ -259,19 +259,19 @@ section.block{padding:104px 0}
 .part p{margin-top:18px;max-width:56ch;font-size:19px;color:#C9D0DC}
 
 /* схемы оборудования */
-.eq{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.eq li{background:#fff;border-radius:24px;padding:16px 16px 28px;transition:transform .25s,box-shadow .25s}
+.eq{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.eq li{background:#fff;border-radius:22px;padding:12px 12px 22px;transition:transform .25s,box-shadow .25s}
 .eq li:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(13,19,32,.08)}
-.eq svg{width:100%;height:auto;background:linear-gradient(180deg,#F6F8FB,#E9EDF3);border-radius:16px;margin-bottom:22px}
-.eq h3{font-size:22px;padding:0 12px}
-.eq p{color:var(--muted);margin-top:8px;padding:0 12px;max-width:52ch}
+.eq svg{width:100%;height:auto;background:linear-gradient(180deg,#F6F8FB,#E9EDF3);border-radius:14px;margin-bottom:16px}
+.eq h3{font-size:18px;padding:0 8px}
+.eq p{color:var(--muted);margin-top:6px;padding:0 8px;font-size:15px}
 .eq-note{margin-top:22px;font-size:14.5px;color:var(--muted)}
 .eq .o{stroke:#0D1320;stroke-width:1.6;stroke-linejoin:round}
 .eq .pp{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .eq .ps{stroke:#E5484D}.eq .pr{stroke:#1F5AE6}.eq .pg{stroke:#F2B01E}.eq .pf{stroke:#8A93A3}.eq .pa{stroke:#7FC4E8}
 .eq .fw{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-dasharray:5 10;opacity:.95;animation:eq-flow 1.2s linear infinite}
 .eq .flame{fill:url(#gFlame);stroke:#D9480F;stroke-width:1.2;stroke-linejoin:round}
-.eq .lb{font:500 10.5px var(--text);fill:#49525F}
+.eq .lb{font:500 11.5px var(--text);fill:#49525F}
 .eq .ld{fill:none;stroke:#9AA3B2;stroke-width:1}
 .eq .sg{fill:none;stroke:#0D1320;stroke-width:1.2;stroke-dasharray:3 4;animation:eq-flow 2.4s linear infinite}
 .eq .sm{fill:none;stroke:#9AA3B2;stroke-width:2.4;stroke-linecap:round}
@@ -378,7 +378,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   .nav{display:none}
   .top .btn{margin-left:auto}
   .calc,.two,.about,.cta,.faq,.where,.seg2{grid-template-columns:1fr}
-  .eq{grid-template-columns:1fr;gap:16px}
+  .eq{grid-template-columns:1fr 1fr}
   .types{grid-template-columns:1fr 1fr}
   .flow{padding:40px 32px;margin-top:56px}
   .flow ol{grid-template-columns:1fr 1fr}
@@ -471,11 +471,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   .flow li::before{font-size:40px;margin-bottom:14px}
   .flow .who{top:20px;right:16px}
   .flow .got{padding-top:16px}
-  .eq{gap:12px}
+  .eq{grid-template-columns:1fr;gap:12px}
   .eq li{padding:12px 12px 22px}
-  .eq h3{font-size:19px;padding:0 8px}
-  .eq p{padding:0 8px}
-  .eq .lb{font-size:12px}
   .types,.quality{grid-template-columns:1fr;gap:0}
   .types li{border-top:1px solid var(--line);padding:18px 0}
   .quality li{padding:20px 0}
