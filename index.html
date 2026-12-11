@@ -91,6 +91,9 @@ h3{font-size:19px;letter-spacing:-.015em;line-height:1.25;font-weight:600}
 .logo svg{width:30px;height:30px;flex:none}
 .nav{display:flex;gap:28px;margin-left:auto;font-size:15.5px;color:var(--muted)}
 .nav a:hover{color:var(--ink)}
+.nav a{white-space:nowrap}
+.nav-m{display:none;font:600 15.5px/1 var(--text);white-space:nowrap}
+.nav-m:hover{color:var(--blue)}
 .top .tel{font:600 15.5px/1 var(--text);white-space:nowrap}
 .top .tel:hover{color:var(--blue)}
 .top.over .tel:hover{color:#9CBDFF}
@@ -385,10 +388,11 @@ label.f{display:grid;gap:7px;font-size:14px;color:#D5DAE3}
 footer{padding:36px 0 44px;color:var(--muted);font-size:14.5px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 
-@media (min-width:1001px) and (max-width:1180px){.top .tel{display:none}}
+@media (min-width:1001px) and (max-width:1180px){.top .tel{display:none}.nav{gap:20px;font-size:15px}}
 @media (max-width:1000px){
   .nav{display:none}
-  .top .tel{margin-left:auto}
+  .nav-m{display:inline-block;margin-left:auto}
+  .top .tel{margin-left:0}
   .top .btn{margin-left:0}
   .calc,.two,.about,.cta,.faq,.where,.seg2{grid-template-columns:1fr}
   .eq{grid-template-columns:1fr 1fr}
@@ -502,6 +506,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   .qa p{padding-right:0}
   .steps,.steps.six{grid-template-columns:1fr;gap:0}
   .hide-s{display:none}
+  .top .wrap{gap:14px}
+  .nav-m{font-size:14.5px}
   .top .btn{display:none}
   .top .tel{font-size:15px}
   .steps li{display:grid;grid-template-columns:34px 1fr;border-top:1px solid var(--line);padding:18px 0}
@@ -1112,8 +1118,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <a href="#home">Для дома</a>
       <a href="#cities">Доставка и монтаж</a>
       <a href="#dealers">Дилерам</a>
+      <a href="/stati">Статьи</a>
       <a href="#faq">Вопросы</a>
     </nav>
+    <a class="nav-m" href="/stati">Статьи</a>
     <a class="tel" href="tel:+77011519757">+7 701 151 9757</a>
     <a class="btn btn-ink btn-sm" href="#request" data-kind="object">Рассчитать<span class="hide-s">&nbsp;объект</span></a>
   </div>
@@ -1675,7 +1683,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <footer>
   <div class="wrap">
     <span>© ХИМТРАСТ, Республика Казахстан · <a href="tel:+77011519757">+7 701 151 9757</a></span>
-    <span><a href="/parovoy-ili-vodogreynyy-kotel">Статья: паровой или водогрейный котёл</a></span>
+    <span><a href="/stati">Статьи о котельных</a></span>
     <span>Обновлено <time datetime="2026-12-11">11 декабря 2026</time> · Разработчик — Elite Klimat</span>
   </div>
 </footer>

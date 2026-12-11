@@ -15,6 +15,7 @@
 <meta property="og:title" content="Паровой или водогрейный котёл: что выбрать для завода">
 <meta property="og:description" content="Каким производствам нужен пар, почему с ним больше хлопот, как перевести тонны пара в мегаватты и когда ставят оба типа котлов.">
 <meta property="og:image" content="https://www.himtrust.com/og-parovoy-ili-vodogreynyy.jpg">
+<link rel="preconnect" href="https://images.unsplash.com">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:published_time" content="2026-12-11">
@@ -36,7 +37,7 @@
    "@id": "https://www.himtrust.com/parovoy-ili-vodogreynyy-kotel#article",
    "headline": "Паровой или водогрейный котёл: что выбрать для завода",
    "description": "Чем паровой котёл отличается от водогрейного, каким производствам нужен пар, как перевести тонны пара в мегаватты и когда ставят оба типа котлов.",
-   "image": "https://www.himtrust.com/og-parovoy-ili-vodogreynyy.jpg",
+   "image": ["https://www.himtrust.com/og-parovoy-ili-vodogreynyy.jpg", "https://images.unsplash.com/photo-1773517459133-be9768f6cac9?auto=format&fit=crop&w=2000&q=75"],
    "datePublished": "2026-12-11",
    "dateModified": "2026-12-11",
    "inLanguage": "ru",
@@ -58,7 +59,8 @@
    "@type": "BreadcrumbList",
    "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "ХИМТРАСТ", "item": "https://www.himtrust.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Паровой или водогрейный котёл", "item": "https://www.himtrust.com/parovoy-ili-vodogreynyy-kotel"}
+    {"@type": "ListItem", "position": 2, "name": "Статьи", "item": "https://www.himtrust.com/stati"},
+    {"@type": "ListItem", "position": 3, "name": "Паровой или водогрейный котёл", "item": "https://www.himtrust.com/parovoy-ili-vodogreynyy-kotel"}
    ]
   },
   {
@@ -137,6 +139,12 @@ h1{font:800 clamp(38px,6vw,72px)/1.02 var(--display);letter-spacing:-.025em;marg
 .flow{stroke-dasharray:10 8;animation:run 1.4s linear infinite}
 @keyframes run{to{stroke-dashoffset:-18}}
 
+.cover{margin:0 0 56px}
+.cover img{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;background:var(--soft)}
+.photo{margin:40px 0 !important}
+.photo img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--soft)}
+.cover figcaption,.photo figcaption{font-size:15px;line-height:1.5;color:var(--muted);margin-top:12px}
+.cover figcaption span,.photo figcaption span{white-space:nowrap;opacity:.75;margin-left:6px}
 table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45;margin:36px 0 !important}
 th,td{text-align:left;vertical-align:top;padding:14px 14px 14px 0;border-top:1px solid var(--line)}
 thead th{font:700 13px/1.3 var(--text);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border-top:0;padding-bottom:10px}
@@ -186,6 +194,9 @@ footer a:hover{color:var(--ink)}
   .top .tel{margin-left:auto}
 }
 @media (max-width:700px){
+  .cover{margin:0 -20px 36px}
+  .cover img{aspect-ratio:4/3}
+  .cover figcaption{padding:0 20px}
   .wrap{padding:0 20px}
   body{font-size:17.5px}
   .top .wrap{gap:16px;height:60px}
@@ -218,6 +229,7 @@ footer a:hover{color:var(--ink)}
     <nav aria-label="Разделы">
       <a href="/#objects">Котельные для объектов</a>
       <a href="/#equipment">Оборудование</a>
+      <a href="/stati">Статьи</a>
       <a href="/#faq">Вопросы</a>
     </nav>
     <a class="tel" href="tel:+77011519757">+7 701 151 9757</a>
@@ -229,14 +241,16 @@ footer a:hover{color:var(--ink)}
 <main>
 <article>
   <div class="wrap">
-    <nav class="crumbs" aria-label="Навигация"><a href="/">ХИМТРАСТ</a> / <a href="/#equipment">Оборудование для котельной</a></nav>
+    <nav class="crumbs" aria-label="Навигация"><a href="/">ХИМТРАСТ</a> / <a href="/stati">Статьи</a></nav>
 
     <header class="head">
       <p class="kicker">Как устроено · Котельные для производства</p>
       <h1>Паровой или водогрейный котёл: что выбрать для&nbsp;завода</h1>
       <p class="lead">Водогрейный котёл нагревает воду для отопления, вентиляции и горячего водоснабжения — она ходит по замкнутому кругу. Паровой превращает воду в пар для технологии: варки, пропарки, сушки, стерилизации. Если производству пар не нужен, ставят водогрейный котёл — его проще эксплуатировать и обслуживать. Объясняем, откуда эта разница и когда разумно ставить оба.</p>
-      <p class="meta"><span>Текст — ХИМТРАСТ</span><span>Обновлено <time datetime="2026-12-11">11 декабря 2026</time></span><span>8 минут чтения</span></p>
+      <p class="meta"><span>Текст — ХИМТРАСТ</span><span>Обновлено <time datetime="2026-12-11">11 декабря 2026</time></span><span>9 минут чтения</span></p>
     </header>
+
+    <figure class="cover"><img src="https://images.unsplash.com/photo-1773517459133-be9768f6cac9?auto=format&fit=crop&w=2000&q=75" srcset="https://images.unsplash.com/photo-1773517459133-be9768f6cac9?auto=format&fit=crop&w=1000&q=75 1000w, https://images.unsplash.com/photo-1773517459133-be9768f6cac9?auto=format&fit=crop&w=2000&q=75 2000w" sizes="(max-width:700px) 100vw, 1200px" alt="Трубопроводы и оборудование промышленной котельной" fetchpriority="high"><figcaption>Котельная завода: котлы, коллекторы, насосы и километры обвязки. <span>Фото: Unsplash</span></figcaption></figure>
 
     <div class="body">
       <div class="text">
@@ -244,6 +258,7 @@ footer a:hover{color:var(--ink)}
         <h2>Машина Ползунова и что от неё осталось</h2>
         <p>В 1766 году на Барнаульском сереброплавильном заводе собирали паровую машину механика Ивана Ползунова. Она должна была качать воздух в плавильные печи вместо водяного колеса. Сам изобретатель не дожил до пуска, а машину вскоре остановили.</p>
         <p>С тех пор пар перестал крутить заводские машины — это давно делает электричество. Но на многих производствах пар остался, и не по привычке. Он лучше всего переносит много тепла при высокой и ровной температуре. А там, где нужно просто держать в цехе +18, его давно сменила горячая вода.</p>
+        <figure class="photo"><img src="https://images.unsplash.com/photo-1689150864856-9bd87d10cd66?auto=format&fit=crop&w=1400&q=75" srcset="https://images.unsplash.com/photo-1689150864856-9bd87d10cd66?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1689150864856-9bd87d10cd66?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(max-width:700px) 100vw, 1200px" alt="Топка старой паровой машины" loading="lazy"><figcaption>Топка старой паровой машины. Принцип с XVIII века не изменился: огонь греет воду, вода становится паром. <span>Фото: Unsplash</span></figcaption></figure>
 
         <h2>Вода отдаёт градусы, пар — скрытую теплоту</h2>
         <p>Водогрейный котёл нагревает воду, насос гонит её к радиаторам, калориферам и теплообменникам. Там вода остывает на 20–30 градусов и возвращается в котёл. Это замкнутый круг: одна и та же вода проходит его годами, а подпитывать систему нужно только на утечки.</p>
@@ -320,6 +335,7 @@ footer a:hover{color:var(--ink)}
           <li><b>Деревообработка:</b> пропарка древесины, горячие прессы для фанеры.</li>
           <li><b>Химия и фармацевтика:</b> обогрев реакторов, стерилизация.</li>
         </ul>
+        <figure class="photo"><img src="https://images.unsplash.com/photo-1651525670054-279c154bc3b6?auto=format&fit=crop&w=1400&q=75" srcset="https://images.unsplash.com/photo-1651525670054-279c154bc3b6?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1651525670054-279c154bc3b6?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(max-width:700px) 100vw, 1200px" alt="Линия пищевого производства" loading="lazy"><figcaption>Пищевые производства — одни из главных потребителей пара: варка, бланширование, стерилизация. <span>Фото: Unsplash</span></figcaption></figure>
         <p>Если вашего процесса в этом списке нет, скорее всего, пар не нужен. Отопление, вентиляцию и горячую воду для душевых водогрейная котельная закроет проще.</p>
 
         <h2>Почему с паром больше хлопот</h2>
@@ -327,6 +343,7 @@ footer a:hover{color:var(--ink)}
         <p><b>Продувка.</b> Чтобы концентрация солей в котле не росла, часть воды регулярно сбрасывают. Это прямые потери воды и тепла.</p>
         <p><b>Конденсат.</b> Его нужно собрать и вернуть в котёл: в нём остаётся заметная часть тепла и уже подготовленная вода. Для этого нужны конденсатоотводчики, баки и насосы — ещё одно хозяйство, за которым следят.</p>
         <p><b>Надзор.</b> Строгие правила для паровых котлов появились не из бюрократии. В XIX веке взрывы котлов были обычным делом, и именно они породили технический надзор: в 1866 году в американском Хартфорде открылась компания, которая одновременно инспектировала и страховала паровые котлы, — она работает до сих пор.</p>
+        <figure class="photo"><img src="https://images.unsplash.com/photo-1703041555997-f51216e6a532?auto=format&fit=crop&w=1400&q=75" srcset="https://images.unsplash.com/photo-1703041555997-f51216e6a532?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1703041555997-f51216e6a532?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(max-width:700px) 100vw, 1200px" alt="Манометр на трубопроводе" loading="lazy"><figcaption>Давление — главный параметр, за которым следят в паровой котельной. <span>Фото: Unsplash</span></figcaption></figure>
         <p class="quote">Паровые котлы с давлением выше 0,07 МПа и водогрейные с температурой воды выше 115 °C в Казахстане относятся к оборудованию, работающему под давлением.</p>
         <p>На такое оборудование распространяются Правила обеспечения промышленной безопасности, утверждённые приказом Министра по инвестициям и развитию № 358 от 30 декабря 2014 года: регистрация до пуска, требования к персоналу, периодические освидетельствования. Водогрейные котлы с температурой воды до 115 °C под эти правила не подпадают, хотя требования газовой и пожарной безопасности к ним, конечно, остаются.</p>
 
@@ -364,6 +381,7 @@ footer a:hover{color:var(--ink)}
           <p>Основное тепло даёт водогрейная котельная, а пар вырабатывает небольшой парогенератор рядом с аппаратом, которому он нужен.</p>
           <p class="fit">Подходит, когда пар нужен одному-двум аппаратам и немного. Не нужно тянуть паропроводы по всей площадке.</p>
         </div>
+        <figure class="photo"><img src="https://images.unsplash.com/photo-1759148414485-5f624fe9d1ea?auto=format&fit=crop&w=1400&q=75" srcset="https://images.unsplash.com/photo-1759148414485-5f624fe9d1ea?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1759148414485-5f624fe9d1ea?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(max-width:700px) 100vw, 1200px" alt="Ряд задвижек с красными маховиками на трубопроводах" loading="lazy"><figcaption>Чем больше групп котлов, тем больше трубопроводов и арматуры, которые нужно обслуживать. <span>Фото: Unsplash</span></figcaption></figure>
         <p>Какая схема выгоднее, решает расчёт: сколько пара, сколько тепла и как они распределены по сменам и сезонам.</p>
 
         <h2>Что подготовить перед расчётом</h2>
@@ -422,7 +440,7 @@ footer a:hover{color:var(--ink)}
 <footer>
   <div class="wrap">
     <span>© ХИМТРАСТ, Республика Казахстан · <a href="tel:+77011519757">+7 701 151 9757</a> · <a href="mailto:info@himtrust.com">info@himtrust.com</a></span>
-    <span><a href="/">Котельные для бизнеса и производства</a></span>
+    <span><a href="/stati">Статьи</a> · <a href="/">Котельные для бизнеса и производства</a></span>
   </div>
 </footer>
 
