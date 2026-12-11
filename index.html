@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Котельные и газовые котлы в Казахстане — ХИМТРАСТ</title>
 <meta name="description" content="Расчёт, смета и поставка котельных для коммерческих и промышленных объектов. Для дома — настенные газовые котлы VSTON 16–50 кВт. Доставка по Казахстану.">
@@ -230,6 +231,10 @@ section.block{padding:104px 0}
 /* два направления и раздел для объектов */
 .seg2{display:grid;grid-template-columns:1.35fr 1fr;gap:20px}
 .shot.dir{min-height:460px;text-decoration:none}
+.shot.dir::before,.shot.wide::before{background:linear-gradient(180deg,rgba(7,12,24,.35) 0%,rgba(7,12,24,.72) 38%,rgba(7,12,24,.95) 100%)}
+.shot.dir>.bg{filter:brightness(.6) saturate(.85)}
+.shot.wide>.bg{filter:brightness(.7)}
+.shot.dir h2,.shot.dir p,.shot.wide h2,.shot.wide p{text-shadow:0 1px 18px rgba(0,0,0,.55)}
 .shot.dir .btn{align-self:flex-start;margin-top:22px}
 .shot.dir.big h2{font-size:clamp(28px,3.4vw,46px);max-width:14ch}
 .shot.wide{min-height:480px;margin-bottom:8px}
@@ -781,7 +786,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 }
 </script>
 </head>
-<body>
+<body class="notranslate" translate="no">
 
 <header class="top over" id="topbar">
   <div class="wrap">
