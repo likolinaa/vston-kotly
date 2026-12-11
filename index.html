@@ -9,11 +9,8 @@
 <!-- Черновик для согласования: закрыт от поисковиков. При запуске на своём домене заменить на content="index, follow" -->
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#04060B">
-<!-- Когда сайт получит адрес, раскомментируйте и подставьте его:
-<link rel="canonical" href="https://ВАШ-ДОМЕН/">
-<meta property="og:url" content="https://ВАШ-ДОМЕН/">
-<meta property="og:image" content="https://ВАШ-ДОМЕН/og.jpg">
--->
+<link rel="canonical" href="https://www.himtrust.com/">
+<meta property="og:url" content="https://www.himtrust.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_KZ">
 <meta property="og:site_name" content="ХИМТРАСТ">
@@ -516,8 +513,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
    "@type": "Organization",
    "@id": "#org",
    "name": "ХИМТРАСТ",
-   "url": "https://www.himtrust.kz",
-   "email": "info@himtrust.kz",
+   "url": "https://www.himtrust.com",
+   "email": "info@himtrust.com",
    "description": "Комплексные поставки инженерного оборудования: котельное, насосное, вентиляционное.",
    "address": {
     "@type": "PostalAddress",
@@ -1390,8 +1387,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
         <p class="lead" id="reqLead">Опишите объект — инженер рассчитает отопление и подберёт оборудование, сметчик подготовит смету.</p>
         <ul class="contacts">
           <li>+7 (XXX) XXX-XX-XX</li>
-          <li><a href="mailto:info@himtrust.kz">info@himtrust.kz</a></li>
-          <li><a href="https://www.himtrust.kz" rel="noopener">himtrust.kz</a></li>
+          <li><a href="mailto:info@himtrust.com">info@himtrust.com</a></li>
+          <li><a href="https://www.himtrust.com" rel="noopener">himtrust.com</a></li>
         </ul>
       </div>
       <form class="req" id="reqForm" data-kind="object" novalidate>
@@ -1646,7 +1643,7 @@ function setKind(k){
 }
 $('reqForm').addEventListener('change', e => { if (e.target.name === 'kind') setKind(e.target.value); });
 
-// ——— Заявка: открываем письмо на info@himtrust.kz ———
+// ——— Заявка: открываем письмо на info@himtrust.com ———
 $('reqForm').addEventListener('submit', e => {
   e.preventDefault();
   const f = e.target, st = $('reqStatus');
@@ -1660,7 +1657,7 @@ $('reqForm').addEventListener('submit', e => {
   rows.push(`Город: ${f.city.value.trim() || '—'}`);
   if (k === 'object') rows.push(`Тип объекта: ${f.otype.value}`, `Площадь или мощность: ${f.size.value.trim() || '—'}`);
   const body = rows.join('\n') + `\n\n${f.task.value.trim() || '—'}`;
-  location.href = 'mailto:info@himtrust.kz?subject=' + encodeURIComponent(KIND[k].subj) + '&body=' + encodeURIComponent(body);
+  location.href = 'mailto:info@himtrust.com?subject=' + encodeURIComponent(KIND[k].subj) + '&body=' + encodeURIComponent(body);
   st.className = ''; st.textContent = 'Письмо открылось в вашей почтовой программе. Осталось нажать «Отправить».';
 });
 </script>
