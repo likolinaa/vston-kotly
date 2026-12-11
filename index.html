@@ -279,6 +279,13 @@ section.block{padding:104px 0}
 .eq h3{font-size:18px;padding:0 8px}
 .eq p{color:var(--muted);margin-top:6px;padding:0 8px;font-size:15px}
 .eq-note{margin-top:22px;font-size:14.5px;color:var(--muted)}
+.art-list{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.art-list li{border-top:1px solid var(--line)}
+.art-list a{display:block;padding:16px 0;font:600 17px/1.4 var(--display);color:var(--ink)}
+.art-list a:hover{color:var(--blue)}
+.art-all{margin-top:20px}
+.art-all a{color:var(--blue);font-weight:600}
+@media (max-width:760px){.art-list{grid-template-columns:1fr}}
 .eq-more{display:inline-block;margin:10px 8px 0;font-weight:600;font-size:15px;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .eq .o{stroke:#0D1320;stroke-width:1.6;stroke-linejoin:round}
 .eq .pp{fill:none;stroke-linecap:round;stroke-linejoin:round}
@@ -1032,7 +1039,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
      "name": "Какой мощности котёл нужен для дома?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "На каждые 10 м² с потолками до 3 метров нужен примерно 1 кВт. Для дома 100 м² подойдёт котёл на 16 кВт, для 200 м² — на 20–24 кВт, для 300 м² — на 32 кВт. Если потолки выше или дом слабо утеплён, берите с запасом около 20 %."
+      "text": "На каждые 10 м² с потолками до 3 метров нужен примерно 1 кВт. Для дома 100 м² подойдёт котёл на 16 кВт, для 200 м² — на 20–24 кВт, для 300 м² — на 32 кВт. Если потолки выше или дом слабо утеплён, берите с запасом около 20 %. Если котёл двухконтурный и греет воду для душа, его мощность выбирают по горячей воде — обычно от 24 кВт. Для северных регионов мощность лучше подтвердить расчётом."
      }
     },
     {
@@ -1048,7 +1055,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
      "name": "Есть ли установка?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Монтажники работают в городах, где есть наши дилеры: Алматы, Астана, Шымкент, Кызылорда и Актау. В другие города котёл доставим, а подключить его сможет местная организация с допуском к газовому оборудованию."
+      "text": "Монтажники работают в городах, где есть наши дилеры: Алматы, Астана, Шымкент, Кызылорда и Актау. В другие города котёл доставим, а подключить его сможет местная лицензированная организация по проекту газоснабжения."
      }
     },
     {
@@ -1162,13 +1169,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="block" style="padding-bottom:0">
   <div class="wrap seg2">
     <a class="shot dir big" href="#objects">
-      <img class="bg" src="https://images.unsplash.com/photo-1707596830261-9c6138a6dd3b?auto=format&fit=crop&w=1600&q=75" alt="" loading="lazy">
+      <img class="bg" src="https://images.unsplash.com/photo-1707596830261-9c6138a6dd3b?auto=format&fit=crop&w=1600&q=75" alt="Промышленный объект с инженерными системами" loading="lazy">
       <h2>Коммерческие и промышленные объекты</h2>
       <p>ЖК, торговые и бизнес-центры, склады, заводы. Расчёт, смета, поставка оборудования, монтаж и запуск котельной.</p>
       <span class="btn btn-white">Перейти к объектам</span>
     </a>
     <a class="shot dir" href="#home">
-      <img class="bg" src="https://images.unsplash.com/photo-1724582586529-62622e50c0b3?auto=format&fit=crop&w=1400&q=75" alt="" loading="lazy">
+      <img class="bg" src="https://images.unsplash.com/photo-1724582586529-62622e50c0b3?auto=format&fit=crop&w=1400&q=75" alt="Гостиная в частном доме" loading="lazy">
       <h2>Частные дома</h2>
       <p>Настенные газовые котлы VSTON от 16 до 50 кВт. Подбор по площади, рассрочка Kaspi.</p>
       <span class="btn btn-glass">Котлы для дома</span>
@@ -1442,12 +1449,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <p>Wi-Fi есть во всех моделях. Убавьте отопление, пока никого нет, и прибавьте по дороге домой.</p>
     </div>
     <div class="shot b">
-      <img class="bg" src="https://images.unsplash.com/photo-1724582586529-62622e50c0b3?auto=format&fit=crop&w=1400&q=75" alt="" loading="lazy">
+      <img class="bg" src="https://images.unsplash.com/photo-1724582586529-62622e50c0b3?auto=format&fit=crop&w=1400&q=75" alt="Гостиная в частном доме" loading="lazy">
       <h2>Батареи и тёплый пол</h2>
       <p>Котёл работает с радиаторами и водяным тёплым полом.</p>
     </div>
     <div class="shot c">
-      <img class="bg" src="https://images.unsplash.com/photo-1696987007764-7f8b85dd3033?auto=format&fit=crop&w=1400&q=75" alt="" loading="lazy">
+      <img class="bg" src="https://images.unsplash.com/photo-1696987007764-7f8b85dd3033?auto=format&fit=crop&w=1400&q=75" alt="Ванная комната в частном доме" loading="lazy">
       <h2>Горячая вода без бойлера</h2>
       <p>Второй контур греет воду для кухни и душа, пока открыт кран.</p>
     </div>
@@ -1596,7 +1603,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 
 <section class="block" id="about" style="padding-top:0">
   <div class="wrap about">
-    <div class="pic"><img class="bg" src="https://images.unsplash.com/photo-1650551182991-b07558247564?auto=format&fit=crop&w=1400&q=75" alt="" loading="lazy"><h2>ХИМТРАСТ поставляет инженерное оборудование больше 15 лет</h2></div>
+    <div class="pic"><img class="bg" src="https://images.unsplash.com/photo-1650551182991-b07558247564?auto=format&fit=crop&w=1400&q=75" alt="Инженерное оборудование котельной" loading="lazy"><h2>ХИМТРАСТ поставляет инженерное оборудование больше 15 лет</h2></div>
     <div class="txt">
       <p>ХИМТРАСТ — поставщик инженерного оборудования из Казахстана. Рассчитываем, комплектуем и запускаем котельные, насосные станции и вентиляцию для жилых комплексов, бизнес-центров, складов и производств в Казахстане, Кыргызстане и Узбекистане.</p>
       <p class="muted">На котлы VSTON даём сервисное гарантийное обслуживание, в городах с дилерами — монтаж. Если нужна котельная для ЖК, цеха или склада — <a href="#request" data-kind="object">оставьте заявку</a>, рассчитаем и подберём оборудование по проекту.</p>
@@ -1606,6 +1613,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
         <div><b>100+</b><span>поставщиков</span></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="block" id="articles" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2>Статьи о котельных</h2>
+      <p>Разбираем вопросы, с которых начинается котельная для объекта: тип, топливо, мощность, водоподготовка.</p>
+    </div>
+    <ul class="art-list">
+      <li><a href="/parovoy-ili-vodogreynyy-kotel">Паровой или водогрейный котёл: что выбрать для завода</a></li>
+      <li><a href="/kak-podobrat-parovoy-kotel">Как подобрать паровой котёл по производительности</a></li>
+      <li><a href="/blochno-modulnaya-kotelnaya">Блочно-модульная котельная: что это и когда её выбирать</a></li>
+      <li><a href="/kryshnaya-kotelnaya">Крышная котельная: плюсы, минусы и требования</a></li>
+      <li><a href="/otoplenie-ceha-i-angara">Отопление цеха и ангара: водяное, воздушное или инфракрасное</a></li>
+      <li><a href="/kotelnaya-bez-gaza">Котельная там, где нет газа</a></li>
+      <li><a href="/vodopodgotovka-dlya-kotelnoy">Водоподготовка для котельной</a></li>
+      <li><a href="/kotel-dlya-doma-150-kvadratov">Какой котёл нужен для дома 150 м²</a></li>
+    </ul>
+    <p class="art-all"><a href="/stati">Все статьи →</a></p>
   </div>
 </section>
 
@@ -1623,9 +1650,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
         <details><summary><h3>Чем паровой котёл отличается от водогрейного?</h3></summary><p>Водогрейный котёл нагревает воду для отопления и горячего водоснабжения. Паровой вырабатывает пар, который нужен производству для технологических процессов. Тип котла выбирают по тому, что требуется объекту: тепло, пар или и то и другое.</p></details>
         <details><summary><h3>Что такое каскадная котельная?</h3></summary><p>В каскадной котельной несколько котлов работают на общую систему. Автоматика включает столько котлов, сколько нужно по нагрузке: зимой работают все, в межсезонье — часть. Так экономятся газ и ресурс оборудования, а при остановке одного котла остальные продолжают работать.</p></details>
         <details><summary><h3>В каких странах работает ХИМТРАСТ?</h3></summary><p>В Казахстане, Кыргызстане и Узбекистане. Котлы VSTON доставляем по всему Казахстану, монтажники работают в Алматы, Астане, Шымкенте, Кызылорде и Актау.</p></details>
-        <details><summary><h3>Какой мощности котёл нужен для дома?</h3></summary><p>На каждые 10 м² с потолками до 3 метров нужен примерно 1 кВт. Для дома 100 м² подойдёт котёл на 16 кВт, для 200 м² — на 20–24 кВт, для 300 м² — на 32 кВт. Если потолки выше или дом слабо утеплён, берите с запасом около 20 %.</p></details>
+        <details><summary><h3>Какой мощности котёл нужен для дома?</h3></summary><p>На каждые 10 м² с потолками до 3 метров нужен примерно 1 кВт. Для дома 100 м² подойдёт котёл на 16 кВт, для 200 м² — на 20–24 кВт, для 300 м² — на 32 кВт. Если потолки выше или дом слабо утеплён, берите с запасом около 20 %. Если котёл двухконтурный и греет воду для душа, его мощность выбирают по горячей воде — обычно от 24 кВт. Для северных регионов мощность лучше подтвердить расчётом.</p></details>
         <details><summary><h3>Где можно купить котёл VSTON?</h3></summary><p>Доставляем по всему Казахстану, заказ оформляется через Kaspi. В Алматы, Астане, Шымкенте, Кызылорде и Актау работают наши дилеры.</p></details>
-        <details><summary><h3>Есть ли установка?</h3></summary><p>Монтажники работают в городах, где есть наши дилеры: Алматы, Астана, Шымкент, Кызылорда и Актау. В другие города котёл доставим, а подключить его сможет местная организация с допуском к газовому оборудованию.</p></details>
+        <details><summary><h3>Есть ли установка?</h3></summary><p>Монтажники работают в городах, где есть наши дилеры: Алматы, Астана, Шымкент, Кызылорда и Актау. В другие города котёл доставим, а подключить его сможет местная лицензированная организация по проекту газоснабжения.</p></details>
         <details><summary><h3>Есть ли гарантийное обслуживание?</h3></summary><p>Да. На котлы действует гарантия 3 года, есть сервисное гарантийное обслуживание.</p></details>
         <details><summary><h3>Что входит в комплект котла VSTON?</h3></summary><p>Вместе с котлом идут стабилизатор напряжения, газовый шланг, газовый фильтр и коаксиальный дымоход. Докупать их отдельно не нужно.</p></details>
         <details><summary><h3>Можно ли купить котёл в рассрочку?</h3></summary><p>Да. Заказ оформляется через Kaspi.kz, доступна рассрочка на срок до 24 месяцев. Ежемесячный платёж указан рядом с каждой моделью.</p></details>
