@@ -259,44 +259,46 @@ section.block{padding:104px 0}
 .part p{margin-top:18px;max-width:56ch;font-size:19px;color:#C9D0DC}
 
 /* схемы оборудования */
-.eq{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.eq li{background:#fff;border-radius:22px;padding:14px 14px 24px;transition:transform .25s,box-shadow .25s}
+.eq{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.eq li{background:#fff;border-radius:24px;padding:16px 16px 28px;transition:transform .25s,box-shadow .25s}
 .eq li:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(13,19,32,.08)}
-.eq svg{width:100%;height:auto;background:var(--soft);border-radius:14px;margin-bottom:18px}
-.eq h3,.eq p{padding:0 10px}
-.eq p{color:var(--muted);margin-top:6px;font-size:15.5px}
-.eq .ln{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.eq .wf{fill:#fff}
-.eq .thin{stroke-width:1.4;opacity:.45}
-.eq .mut{stroke:#9AA3B2}
-.eq .bl{stroke:var(--blue)}
-.eq .ht{stroke:#FF6B2C}
-.eq .fl{fill:#FFE1CF}
-.eq .fill{fill:#FF6B2C;stroke:none}
-.eq .dot{fill:var(--ink)}
-.eq .dot.ok{fill:#22A861}
-.eq .dot.hot{fill:#FF6B2C}
-.eq .flow{stroke-dasharray:7 7;animation:eq-flow 1.1s linear infinite}
-.eq .flow.rev{animation-direction:reverse}
-.eq .flow.thin{opacity:.8}
+.eq svg{width:100%;height:auto;background:linear-gradient(180deg,#F6F8FB,#E9EDF3);border-radius:16px;margin-bottom:22px}
+.eq h3{font-size:22px;padding:0 12px}
+.eq p{color:var(--muted);margin-top:8px;padding:0 12px;max-width:52ch}
+.eq-note{margin-top:22px;font-size:14.5px;color:var(--muted)}
+.eq .o{stroke:#0D1320;stroke-width:1.6;stroke-linejoin:round}
+.eq .pp{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.eq .ps{stroke:#E5484D}.eq .pr{stroke:#1F5AE6}.eq .pg{stroke:#F2B01E}.eq .pf{stroke:#8A93A3}.eq .pa{stroke:#7FC4E8}
+.eq .fw{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-dasharray:5 10;opacity:.95;animation:eq-flow 1.2s linear infinite}
+.eq .flame{fill:url(#gFlame);stroke:#D9480F;stroke-width:1.2;stroke-linejoin:round}
+.eq .lb{font:500 10.5px var(--text);fill:#49525F}
+.eq .ld{fill:none;stroke:#9AA3B2;stroke-width:1}
+.eq .sg{fill:none;stroke:#0D1320;stroke-width:1.2;stroke-dasharray:3 4;animation:eq-flow 2.4s linear infinite}
+.eq .sm{fill:none;stroke:#9AA3B2;stroke-width:2.4;stroke-linecap:round}
+.eq .bw{fill:none;stroke:#C9D0DA;stroke-width:2;stroke-linecap:round}
+.eq .bw2{fill:none;stroke:#5D6675;stroke-width:1.4}
+.eq .pl{fill:none;stroke:#8A93A3;stroke-width:1.6}
+.eq .im{fill:none;stroke:#1F5AE6;stroke-width:2.6;stroke-linecap:round}
+.eq .nd{fill:none;stroke:#E5484D;stroke-width:2.2;stroke-linecap:round}
+.eq .hd{fill:none;stroke:#E5484D;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.eq .mb{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round}
 .eq .flk{transform-box:fill-box;transform-origin:left center;animation:eq-flick .55s ease-in-out infinite}
 .eq .rise{animation:eq-rise 2.6s ease-out infinite}
-.eq .spin{transform-box:fill-box;transform-origin:center;animation:eq-spin 2.4s linear infinite}
-.eq .spin.slow{animation-duration:7s}
+.eq .spin{transform-box:fill-box;transform-origin:center;animation:eq-spin 1.6s linear infinite}
 .eq .blk{animation:eq-blink 1.8s steps(1) infinite}
-.eq .casc{animation:eq-casc 3.6s ease-in-out infinite}
+.eq .casc{animation:eq-casc 4.5s ease-in-out infinite}
 .eq .needle{animation:eq-needle 3.2s ease-in-out infinite}
 .eq .bob{animation:eq-bob 3s ease-in-out infinite}
-.eq .d2{animation-delay:.9s}
-.eq .d3{animation-delay:1.8s}
-@keyframes eq-flow{to{stroke-dashoffset:-28}}
-@keyframes eq-flick{0%,100%{transform:scale(1,1)}50%{transform:scale(1.14,.86)}}
+.eq .d2{animation-delay:1.1s}
+.eq .d3{animation-delay:2.2s}
+@keyframes eq-flow{to{stroke-dashoffset:-30}}
+@keyframes eq-flick{0%,100%{transform:scale(1,1)}50%{transform:scale(1.1,.88)}}
 @keyframes eq-rise{0%{transform:translateY(8px);opacity:0}30%{opacity:1}100%{transform:translateY(-12px);opacity:0}}
 @keyframes eq-spin{to{transform:rotate(360deg)}}
 @keyframes eq-blink{0%,49%{opacity:.25}50%,100%{opacity:1}}
-@keyframes eq-casc{0%,100%{opacity:.15}35%,65%{opacity:1}}
+@keyframes eq-casc{0%,100%{opacity:.12}30%,70%{opacity:1}}
 @keyframes eq-needle{0%,100%{transform:rotate(-40deg)}50%{transform:rotate(45deg)}}
-@keyframes eq-bob{0%,100%{transform:translateY(-6px)}50%{transform:translateY(7px)}}
+@keyframes eq-bob{0%,100%{transform:translateY(-5px)}50%{transform:translateY(6px)}}
 .team{margin-top:96px}
 .team h2{margin-bottom:0}
 
@@ -376,8 +378,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   .nav{display:none}
   .top .btn{margin-left:auto}
   .calc,.two,.about,.cta,.faq,.where,.seg2{grid-template-columns:1fr}
-  .eq{grid-template-columns:1fr 1fr}
-  .team{margin-top:64px;gap:24px}
+  .eq{grid-template-columns:1fr;gap:16px}
   .types{grid-template-columns:1fr 1fr}
   .flow{padding:40px 32px;margin-top:56px}
   .flow ol{grid-template-columns:1fr 1fr}
@@ -470,9 +471,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   .flow li::before{font-size:40px;margin-bottom:14px}
   .flow .who{top:20px;right:16px}
   .flow .got{padding-top:16px}
-  .eq{grid-template-columns:1fr;gap:12px}
-  .eq li{padding:12px 12px 20px}
-  .team{margin-top:48px}
+  .eq{gap:12px}
+  .eq li{padding:12px 12px 22px}
+  .eq h3{font-size:19px;padding:0 8px}
+  .eq p{padding:0 8px}
+  .eq .lb{font-size:12px}
   .types,.quality{grid-template-columns:1fr;gap:0}
   .types li{border-top:1px solid var(--line);padding:18px 0}
   .quality li{padding:20px 0}
@@ -863,6 +866,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 </head>
 <body class="notranslate" translate="no">
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6F8FA"/><stop offset=".5" stop-color="#DDE2E9"/><stop offset="1" stop-color="#AEB7C4"/></linearGradient>
+  <linearGradient id="gJacket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4B7FF2"/><stop offset=".55" stop-color="#1F5AE6"/><stop offset="1" stop-color="#143F9F"/></linearGradient>
+  <linearGradient id="gDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A5568"/><stop offset="1" stop-color="#1B2434"/></linearGradient>
+  <linearGradient id="gFlame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE9A8"/><stop offset=".45" stop-color="#FFB03B"/><stop offset="1" stop-color="#FF5A1F"/></linearGradient>
+</defs></svg>
+
 <header class="top over" id="topbar">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="ХИМТРАСТ — в начало">
@@ -979,111 +989,148 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     </div>
     <ul class="eq">
       <li>
-        <svg viewBox="0 0 240 150" aria-hidden="true">
-  <path class="ln" d="M52 128h124M72 116v12M156 116v12"/>
-  <rect class="ln wf" x="40" y="46" width="150" height="70" rx="35"/>
-  <path class="ln thin" d="M122 62h52M122 100h52"/>
-  <rect class="ln wf" x="14" y="65" width="28" height="32" rx="5"/>
-  <path class="ln ht fl flk" d="M46 81c16-12 44-12 68 0-24 12-52 12-68 0z"/>
-  <path class="ln ht flow" d="M150 46V26h44"/>
-  <path class="ln bl flow rev" d="M190 100h36"/>
-  <path class="ln mut rise" d="M204 20c-4-5 4-7 0-12"/>
-  <path class="ln mut rise d2" d="M216 20c-4-5 4-7 0-12"/>
+        <svg viewBox="0 0 360 230" role="img" aria-label="Разрез водогрейного котла: горелка, жаровая труба, дымогарные трубы, подача и обратка">
+  <path class="o" fill="#C9D0DA" d="M96 180h16v14H96zM238 180h16v14h-16z"/><path class="ld" d="M70 194h214"/>
+  <path class="pp pf" d="M263 94V40" stroke-width="9"/><path class="fw" d="M263 94V40"/>
+  <path class="pp pr" d="M210 34V80" stroke-width="7"/><path class="fw" d="M210 34V80"/>
+  <path class="pp ps" d="M124 80V34" stroke-width="7"/><path class="fw" d="M124 80V34"/>
+  <rect class="o" x="60" y="80" width="234" height="100" rx="14" fill="url(#gJacket)"/>
+  <rect class="o" x="78" y="92" width="198" height="76" rx="6" fill="#D9E6FB"/>
+  <rect class="o" x="78" y="134" width="180" height="26" fill="#FFF3E8"/>
+  <path class="flame flk" d="M82 147c22-11 62-11 96 0-34 11-74 11-96 0z"/>
+  <rect class="o" x="258" y="114" width="18" height="48" fill="#C9D0DA"/>
+  <rect class="o" x="258" y="92" width="18" height="20" fill="#C9D0DA"/>
+  <rect class="o" x="78" y="92" width="16" height="38" fill="#C9D0DA"/>
+  <path class="pp pf" d="M258 123H94" stroke-width="6"/><path class="fw" d="M258 123H94"/>
+  <path class="pp pf" d="M94 102H258" stroke-width="6"/><path class="fw" d="M94 102H258"/>
+  <rect class="o" x="24" y="130" width="38" height="34" rx="5" fill="url(#gDark)"/><rect class="o" x="62" y="140" width="16" height="14" fill="#8A93A3"/>
+  <circle class="o" cx="40" cy="122" r="12" fill="url(#gDark)"/><g class="spin"><path class="bw" d="M40 113v18M31 122h18"/></g>
+  <path class="ld" d="M124 30V20"/><text class="lb" x="124" y="15" text-anchor="middle">подача</text>
+  <path class="ld" d="M210 30V20"/><text class="lb" x="210" y="15" text-anchor="middle">обратка</text>
+  <text class="lb" x="276" y="36" text-anchor="start">дымовые газы</text>
+  <path class="ld" d="M44 168v22"/><text class="lb" x="18" y="204" text-anchor="start">горелка</text>
+  <path class="ld" d="M150 160v40"/><text class="lb" x="150" y="214" text-anchor="middle">жаровая труба</text>
+  <path class="ld" d="M226 112l52 94"/><text class="lb" x="286" y="214" text-anchor="middle">дымогарные трубы</text>
 </svg>
         <h3>Паровые и водогрейные котлы</h3>
-        <p>Для отопления, горячей воды и технологического пара.</p>
+        <p>Горелка греет жаровую трубу, дымовые газы трижды проходят сквозь воду и отдают ей тепло.</p>
       </li>
       <li>
-        <svg viewBox="0 0 240 150" aria-hidden="true">
-  <path class="ln" d="M14 126h214"/>
-  <rect class="ln wf" x="30" y="58" width="158" height="68" rx="4"/>
-  <path class="ln thin" d="M88 58v68M108 58v68M172 58v68"/>
-  <rect class="ln wf" x="44" y="80" width="28" height="46"/>
-  <circle class="dot" cx="66" cy="104" r="2"/>
-  <rect class="ln wf" x="120" y="74" width="40" height="20" rx="2"/>
-  <path class="ln thin" d="M124 80h32M124 87h32"/>
-  <rect class="ln wf" x="198" y="30" width="14" height="96"/>
-  <path class="ln thin" d="M198 54h14M198 92h14"/>
-  <path class="ln mut rise" d="M205 24c-5-6 5-8 0-14"/>
-  <path class="ln mut rise d2" d="M205 24c5-6-5-8 0-14"/>
-  <path class="ln ht flow rev" d="M30 104H10"/>
-  <path class="ln bl flow" d="M30 116H10"/>
+        <svg viewBox="0 0 360 230" role="img" aria-label="Блочно-модульная котельная: два котла в модуле, ввод газа, дымовая труба, подача и обратка теплосети">
+  <path class="ld" d="M8 196h344"/>
+  <path class="pp ps" d="M236 112H346" stroke-width="7"/><path class="fw" d="M236 112H346"/>
+  <path class="pp pr" d="M346 182H236" stroke-width="7"/><path class="fw" d="M346 182H236"/>
+  <rect class="o" x="264" y="40" width="16" height="156" fill="url(#gSteel)"/><path class="o" d="M264 84h16M264 140h16" fill="none"/>
+  <path class="sm rise" d="M272 34c-6-7 6-10 0-18"/><path class="sm rise d2" d="M272 34c6-7-6-10 0-18"/>
+  <rect class="o" x="40" y="88" width="210" height="108" fill="#F4F6F9"/>
+  <rect class="o" x="36" y="78" width="218" height="12" rx="2" fill="url(#gDark)"/>
+  <path class="pp pf" d="M96 132V100H264" stroke-width="6"/><path class="fw" d="M96 132V100H264"/><path class="pp pf" d="M176 132V100" stroke-width="6"/><path class="fw" d="M176 132V100"/>
+  <path class="pp ps" d="M88 132V112H236" stroke-width="7"/><path class="fw" d="M88 132V112H236"/><path class="pp ps" d="M168 132V112" stroke-width="7"/><path class="fw" d="M168 132V112"/>
+  <path class="pp pr" d="M236 182H110V176" stroke-width="7"/><path class="fw" d="M236 182H110V176"/><path class="pp pr" d="M190 182V176" stroke-width="7"/><path class="fw" d="M190 182V176"/>
+  <path class="pp pg" d="M8 122H50V152H58" stroke-width="5"/><path class="fw" d="M8 122H50V152H58"/><path class="pp pg" d="M50 122H132V152H138" stroke-width="5"/><path class="fw" d="M50 122H132V152H138"/>
+  <rect class="o" x="72" y="132" width="60" height="44" rx="9" fill="url(#gJacket)"/><rect class="o" x="58" y="146" width="14" height="14" rx="2" fill="url(#gDark)"/>
+  <rect class="o" x="152" y="132" width="60" height="44" rx="9" fill="url(#gJacket)"/><rect class="o" x="138" y="146" width="14" height="14" rx="2" fill="url(#gDark)"/>
+  <circle class="o" cx="226" cy="182" r="9" fill="#fff"/><path d="M230 177v10l-8-5z" fill="#0D1320"/>
+  <text class="lb" x="8" y="114" text-anchor="start">газ</text>
+  <text class="lb" x="145" y="72" text-anchor="middle">блок-модуль</text>
+  <text class="lb" x="102" y="214" text-anchor="middle">котёл 1</text><text class="lb" x="182" y="214" text-anchor="middle">котёл 2</text>
+  <path class="ld" d="M226 192v10"/><text class="lb" x="226" y="214" text-anchor="middle">насос</text>
+  <text class="lb" x="350" y="104" text-anchor="end">в теплосеть</text><text class="lb" x="350" y="174" text-anchor="end">из теплосети</text>
+  <text class="lb" x="290" y="50" text-anchor="start">дымовая</text><text class="lb" x="290" y="63" text-anchor="start">труба</text>
 </svg>
         <h3>Блочно-модульные котельные</h3>
-        <p>Собираются на заводе и приезжают на объект готовыми к подключению.</p>
+        <p>Котлы, насосы и обвязка собраны в модуле на заводе. На объекте подключают газ, теплосеть и дымовую трубу.</p>
       </li>
       <li>
-        <svg viewBox="0 0 240 150" aria-hidden="true">
-  <path class="ln thin" d="M55 30V16h130v14M120 30V16"/>
-  <rect class="ln wf" x="30" y="30" width="50" height="68" rx="7"/>
-  <rect class="ln wf" x="95" y="30" width="50" height="68" rx="7"/>
-  <rect class="ln wf" x="160" y="30" width="50" height="68" rx="7"/>
-  <path class="ln thin" d="M42 78h26M107 78h26M172 78h26"/>
-  <path class="ht fill casc" d="M55 44c6 7 9 11 9 16a9 9 0 0 1-18 0c0-5 3-9 9-16z"/>
-  <path class="ht fill casc d2" d="M120 44c6 7 9 11 9 16a9 9 0 0 1-18 0c0-5 3-9 9-16z"/>
-  <path class="ht fill casc d3" d="M185 44c6 7 9 11 9 16a9 9 0 0 1-18 0c0-5 3-9 9-16z"/>
-  <path class="ln" d="M46 98v18M64 98v32M111 98v18M129 98v32M176 98v18M194 98v32"/>
-  <path class="ln ht flow" d="M18 116h204"/>
-  <path class="ln bl flow rev" d="M18 130h204"/>
+        <svg viewBox="0 0 360 230" role="img" aria-label="Каскад настенных котлов: общий дымоход, коллекторы подачи и обратки, гидрострелка">
+  <path class="pp pf" d="M82 62V40" stroke-width="6"/><path class="fw" d="M82 62V40"/><path class="pp pf" d="M152 62V40" stroke-width="6"/><path class="fw" d="M152 62V40"/><path class="pp pf" d="M222 62V40" stroke-width="6"/><path class="fw" d="M222 62V40"/><path class="pp pf" d="M70 40H300V14" stroke-width="8"/><path class="fw" d="M70 40H300V14"/>
+  <path class="pp ps" d="M70 136V162H268" stroke-width="7"/><path class="fw" d="M70 136V162H268"/><path class="pp ps" d="M140 136V162" stroke-width="7"/><path class="fw" d="M140 136V162"/><path class="pp ps" d="M210 136V162" stroke-width="7"/><path class="fw" d="M210 136V162"/>
+  <path class="pp pr" d="M268 186H94V136" stroke-width="7"/><path class="fw" d="M268 186H94V136"/><path class="pp pr" d="M164 186V136" stroke-width="7"/><path class="fw" d="M164 186V136"/><path class="pp pr" d="M234 186V136" stroke-width="7"/><path class="fw" d="M234 186V136"/>
+  <rect class="o" x="56" y="62" width="52" height="74" rx="6" fill="url(#gSteel)"/><rect x="66" y="106" width="32" height="16" rx="3" fill="#0D1320"/><path class="flame casc " d="M82 72c6 7 9 11 9 16a9 9 0 0 1-18 0c0-5 3-9 9-16z"/><rect class="o" x="126" y="62" width="52" height="74" rx="6" fill="url(#gSteel)"/><rect x="136" y="106" width="32" height="16" rx="3" fill="#0D1320"/><path class="flame casc d2" d="M152 72c6 7 9 11 9 16a9 9 0 0 1-18 0c0-5 3-9 9-16z"/><rect class="o" x="196" y="62" width="52" height="74" rx="6" fill="url(#gSteel)"/><rect x="206" y="106" width="32" height="16" rx="3" fill="#0D1320"/><path class="flame casc d3" d="M222 72c6 7 9 11 9 16a9 9 0 0 1-18 0c0-5 3-9 9-16z"/>
+  <rect class="o" x="266" y="150" width="24" height="48" rx="9" fill="url(#gSteel)"/>
+  <path class="pp ps" d="M290 162H348" stroke-width="7"/><path class="fw" d="M290 162H348"/><path class="pp pr" d="M348 186H290" stroke-width="7"/><path class="fw" d="M348 186H290"/>
+  <text class="lb" x="186" y="30" text-anchor="middle">общий дымоход</text>
+  <text class="lb" x="152" y="214" text-anchor="middle">котлы включаются по мере роста нагрузки</text>
+  <path class="ld" d="M278 148V124"/><text class="lb" x="278" y="118" text-anchor="middle">гидрострелка</text>
+  <text class="lb" x="350" y="154" text-anchor="end">в систему</text><text class="lb" x="350" y="204" text-anchor="end">из системы</text>
 </svg>
         <h3>Крышные и каскадные котельные</h3>
-        <p>Несколько котлов в каскаде: нагрузка регулируется числом работающих.</p>
+        <p>Котлы работают на общие коллекторы и включаются по очереди: чем холоднее, тем больше котлов в работе.</p>
       </li>
       <li>
-        <svg viewBox="0 0 240 150" aria-hidden="true">
-  <circle class="ln wf" cx="50" cy="46" r="15"/>
-  <g class="spin"><path class="ln thin" d="M50 34v24M38 46h24"/></g>
-  <rect class="ln wf" x="20" y="60" width="60" height="44" rx="8"/>
-  <rect class="ln wf" x="80" y="70" width="30" height="24"/>
-  <path class="ln ht fl flk" d="M112 82c16-13 36-10 52 0-16 10-36 13-52 0z"/>
-  <rect class="ln wf" x="180" y="26" width="46" height="100" rx="5"/>
-  <rect class="ln thin" x="188" y="36" width="30" height="16" rx="2"/>
-  <circle class="dot ok blk" cx="192" cy="64" r="3"/>
-  <circle class="dot blk d2" cx="203" cy="64" r="3"/>
-  <circle class="dot hot blk d3" cx="214" cy="64" r="3"/>
-  <circle class="ln wf" cx="203" cy="96" r="14"/>
-  <path class="ln bl needle" style="transform-origin:203px 96px" d="M203 96V86"/>
-  <path class="ln bl flow thin" d="M180 116H50v-12"/>
+        <svg viewBox="0 0 360 230" role="img" aria-label="Газовая горелка: вентилятор подаёт воздух, газ идёт через клапаны, шкаф управления следит за пламенем">
+  <path class="pp pa" d="M14 124H60" stroke-width="6"/><path class="fw" d="M14 124H60"/>
+  <path class="pp pg" d="M14 200H136V162" stroke-width="6"/><path class="fw" d="M14 200H136V162"/>
+  <rect class="o" x="196" y="78" width="10" height="100" fill="#9AA3B2"/>
+  <path class="flame flk" d="M206 128c22-16 52-13 74 0-22 13-52 16-74 0z"/>
+  <rect class="o" x="150" y="114" width="46" height="28" fill="url(#gSteel)"/>
+  <rect class="o" x="60" y="94" width="92" height="68" rx="10" fill="url(#gDark)"/>
+  <path class="bw" d="M64 110h10M64 120h10M64 130h10M64 140h10"/>
+  <circle cx="110" cy="128" r="24" fill="#1B2434" stroke="#5D6675" stroke-width="1.5"/><g class="spin"><path class="bw" d="M110 106v44M88 128h44M94 112l32 32M126 112l-32 32"/></g><circle cx="110" cy="128" r="5" fill="#C9D0DA"/>
+  <path class="o" d="M44 192l10 8-10 8zM64 192l-10 8 10 8z" fill="#fff"/><rect class="o" x="48" y="180" width="12" height="10" fill="url(#gDark)"/>
+  <path class="o" d="M84 192l10 8-10 8zM104 192l-10 8 10 8z" fill="#fff"/><rect class="o" x="88" y="180" width="12" height="10" fill="url(#gDark)"/>
+  <rect class="o" x="296" y="44" width="52" height="100" rx="5" fill="#fff"/>
+  <rect x="304" y="54" width="36" height="18" rx="2" fill="#0D1320"/>
+  <circle class="blk" cx="310" cy="84" r="3.5" fill="#22A861"/><circle class="blk d2" cx="322" cy="84" r="3.5" fill="#F2B01E"/><circle class="blk d3" cx="334" cy="84" r="3.5" fill="#E5484D"/>
+  <circle class="o" cx="322" cy="116" r="13" fill="#F4F6F9"/><path class="nd needle" style="transform-origin:322px 116px" d="M322 116V106"/>
+  <path class="sg" d="M296 64H110V94"/><path class="sg" d="M322 144v66H94v-2"/><path class="sg" d="M296 100H244V122"/>
+  <text class="lb" x="14" y="114" text-anchor="start">воздух</text><text class="lb" x="14" y="220" text-anchor="start">газ</text>
+  <path class="ld" d="M74 180V170"/><text class="lb" x="40" y="172" text-anchor="middle">клапаны</text>
+  <text class="lb" x="110" y="86" text-anchor="middle">вентилятор</text>
+  <text class="lb" x="244" y="160" text-anchor="middle">пламя</text>
+  <text class="lb" x="350" y="36" text-anchor="end">шкаф управления</text>
+  <text class="lb" x="214" y="225" text-anchor="middle">команды и контроль пламени</text>
 </svg>
         <h3>Горелки и автоматика</h3>
-        <p>Газовые и комбинированные горелки, шкафы управления, КИПиА.</p>
+        <p>Вентилятор подаёт воздух, клапаны дозируют газ. Автоматика держит мощность и отключает газ, если пламя погасло.</p>
       </li>
       <li>
-        <svg viewBox="0 0 240 150" aria-hidden="true">
-  <path class="ln" d="M40 118h44M50 110v8M74 110v8"/>
-  <path class="ln bl flow" d="M8 80h26"/>
-  <circle class="ln wf" cx="62" cy="80" r="28"/>
-  <g class="spin"><path class="ln bl" d="M62 80c0-10 6-16 14-18M62 80c10 0 16 6 18 14M62 80c0 10-6 16-14 18M62 80c-10 0-16-6-18-14"/></g>
-  <circle class="ln wf" cx="62" cy="80" r="5"/>
-  <path class="ln bl flow" d="M62 52V28h56v18h22"/>
-  <rect class="ln wf" x="140" y="34" width="64" height="88" rx="4"/>
-  <path class="ln thin" d="M152 44v68M160 44v68M168 44v68M176 44v68M184 44v68M192 44v68"/>
-  <path class="ln bl flow" d="M204 46h26"/>
-  <path class="ln ht flow" d="M230 110h-26"/>
-  <path class="ln ht flow" d="M140 110h-24"/>
+        <svg viewBox="0 0 360 230" role="img" aria-label="Пластинчатый теплообменник: греющая вода от котла отдаёт тепло нагреваемой воде, насос возвращает её в котёл">
+  <path class="o" fill="#C9D0DA" d="M58 188h44v8H58z"/>
+  <path class="pp ps" d="M14 70H214" stroke-width="7"/><path class="fw" d="M14 70H214"/>
+  <path class="pp pr" d="M214 164H104" stroke-width="7"/><path class="fw" d="M214 164H104"/>
+  <path class="pp pr" d="M78 138V112H14" stroke-width="7"/><path class="fw" d="M78 138V112H14"/>
+  <path class="pp pr" d="M346 164H276" stroke-width="7"/><path class="fw" d="M346 164H276"/>
+  <path class="pp ps" d="M276 70H346" stroke-width="7"/><path class="fw" d="M276 70H346"/>
+  <rect class="o" x="200" y="50" width="92" height="134" rx="6" fill="url(#gSteel)"/>
+  <path class="pl" d="M222 62v110M232 62v110M242 62v110M252 62v110M262 62v110"/>
+  <circle class="o" cx="216" cy="70" r="8" fill="#E5484D"/><circle class="o" cx="216" cy="164" r="8" fill="#1F5AE6"/>
+  <circle class="o" cx="276" cy="70" r="8" fill="#E5484D"/><circle class="o" cx="276" cy="164" r="8" fill="#1F5AE6"/>
+  <circle class="o" cx="78" cy="164" r="26" fill="url(#gSteel)"/>
+  <g class="spin"><path class="im" d="M78 164c0-10 6-16 14-18M78 164c10 0 16 6 18 14M78 164c0 10-6 16-14 18M78 164c-10 0-16-6-18-14"/></g><circle class="o" cx="78" cy="164" r="5" fill="#fff"/>
+  <text class="lb" x="14" y="60" text-anchor="start">от котла, горячая</text>
+  <text class="lb" x="14" y="102" text-anchor="start">к котлу, остывшая</text>
+  <text class="lb" x="78" y="214" text-anchor="middle">насос</text>
+  <text class="lb" x="246" y="42" text-anchor="middle">пластинчатый теплообменник</text>
+  <text class="lb" x="346" y="60" text-anchor="end">нагретая</text><text class="lb" x="346" y="154" text-anchor="end">холодная</text>
+  <text class="lb" x="246" y="204" text-anchor="middle">потоки идут навстречу</text>
 </svg>
         <h3>Насосы и теплообменники</h3>
-        <p>Насосные и повысительные станции, пластинчатые и кожухотрубные теплообменники.</p>
+        <p>Насос гонит воду по контуру. В теплообменнике горячая вода котла греет воду потребителя, не смешиваясь с ней.</p>
       </li>
       <li>
-        <svg viewBox="0 0 240 150" aria-hidden="true">
-  <path class="ln" d="M10 92h74M156 92h74M10 110h74M156 110h74"/>
-  <path class="ln bl flow" d="M10 101h220"/>
-  <path class="ln" d="M84 84v34M156 84v34"/>
-  <path class="ln wf" d="M96 88l24 13-24 13zM144 88l-24 13 24 13z"/>
-  <path class="ln" d="M120 101V62"/>
-  <g class="spin slow"><circle class="ln wf" cx="120" cy="54" r="16"/><path class="ln thin" d="M120 38v32M104 54h32"/></g>
-  <circle class="ln wf" cx="44" cy="62" r="14"/>
-  <path class="ln" d="M44 76v16"/>
-  <path class="ln bl needle" style="transform-origin:44px 62px" d="M44 62V52"/>
-  <rect class="ln ht wf" x="186" y="20" width="34" height="52" rx="17"/>
-  <path class="ln ht" d="M203 72v20"/>
-  <path class="ln ht thin bob" d="M190 46h26"/>
+        <svg viewBox="0 0 360 230" role="img" aria-label="Обвязка обратной линии: кран, фильтр, расширительный бак, насос, обратный клапан, манометр">
+  <path class="pp pr" d="M12 150H348" stroke-width="9"/><path class="fw" d="M12 150H348"/>
+  <path class="pp pr" d="M166 150V98" stroke-width="4"/><path class="fw" d="M166 150V98"/>
+  <rect class="o" x="150" y="34" width="32" height="64" rx="16" fill="#E5484D"/><path class="mb bob" d="M154 66h24"/>
+  <path class="o" d="M34 138l16 12-16 12zM66 138l-16 12 16 12z" fill="#fff"/><path class="hd" d="M50 150V128h20"/>
+  <path class="o" d="M92 140h30v20H92z" fill="url(#gSteel)"/><path class="o" d="M104 160l16 22h-14l-10-22z" fill="url(#gSteel)"/><path class="bw2" d="M98 146h18M98 152h18"/>
+  <circle class="o" cx="222" cy="150" r="16" fill="#fff"/><path d="M216 141v18l15-9z" fill="#0D1320"/>
+  <path class="o" d="M262 138l20 12-20 12z" fill="#0D1320"/><path class="o" d="M284 136v28" fill="none" stroke-width="2.6"/>
+  <path class="pp pr" d="M320 150V112" stroke-width="3"/><path class="fw" d="M320 150V112"/><circle class="o" cx="320" cy="96" r="16" fill="#fff"/><path class="nd needle" style="transform-origin:320px 96px" d="M320 96V84"/><path class="ld" d="M308 96h3M329 96h3M320 84v-1"/>
+  <text class="lb" x="12" y="134" text-anchor="start">поток</text>
+  <text class="lb" x="50" y="188" text-anchor="middle">кран</text>
+  <text class="lb" x="106" y="200" text-anchor="middle">фильтр</text>
+  <text class="lb" x="166" y="26" text-anchor="middle">расширительный бак</text>
+  <text class="lb" x="222" y="188" text-anchor="middle">насос</text>
+  <text class="lb" x="272" y="188" text-anchor="middle">обратный</text><text class="lb" x="272" y="201" text-anchor="middle">клапан</text>
+  <text class="lb" x="320" y="70" text-anchor="middle">манометр</text>
 </svg>
         <h3>Арматура и обвязка</h3>
-        <p>Трубопроводная и запорная арматура, расширительные баки, водоподготовка.</p>
+        <p>Краны отсекают участок, фильтр ловит грязь, обратный клапан не пускает воду назад, бак принимает расширение воды.</p>
       </li>
     </ul>
+    <p class="eq-note">Схемы показывают принцип работы. Состав и компоновку оборудования для конкретного объекта определяет проект.</p>
 
   </div>
 </section>
